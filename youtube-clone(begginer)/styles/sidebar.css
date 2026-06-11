@@ -1,0 +1,30 @@
+.side-bar{
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  background-color: white;
+  top: 55px;
+  width: 80px;
+  z-index: 200;
+}
+.sidebar-icon{
+
+  height: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  cursor: pointer;
+}
+.sidebar-icon:hover{
+  background-color: lightgray;
+}
+.sidebar-icon img{
+  height: 24px;
+  margin-bottom: 4px;
+}
+.sidebar-icon div{
+  font-family: roboto,Arial;
+  font-size: 12px;
+  
+}
